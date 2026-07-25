@@ -1,0 +1,552 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    text-decoration: none;
+    list-style: none;
+}
+.navbar{
+    background: #111;
+    position: fixed;
+    width: 100%;
+    padding: 30px 100px;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+.navbar_container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar_logo{
+    color: #f7d117;
+    font-size: 2rem;
+    font-weight: 600;;
+}
+.navbar_menu{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.nav-item{
+    list-style: none;
+}
+.nav-link{
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.nav-link:hover{
+    background: #006b3f;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.hero{
+    min-height: 100vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("images/community.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 20px;
+}
+
+
+.hero-content{
+    max-width: 800px;
+    text-align: center;
+    color: white;
+}
+
+
+.hero-content h2{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+
+.hero-content p{
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+.btn{
+
+    display: inline-block;
+    background: #006b3f;
+    color: white;
+
+    padding: 12px 25px;
+    border-radius: 5px;
+
+    margin: 10px;
+
+    transition: 0.3s;
+
+}
+
+.btn:hover{
+
+    background: #f7d117;
+    color: black;
+
+}
+
+.secondary-btn{
+
+    background: #f7d117;
+    color: black;
+
+}
+.welcome,
+.mission,
+.statistics,
+.featured-event,
+.volunteer,
+.projects,
+.gallery,
+.events-section,
+.contact-section{
+
+    padding: 70px 10%;
+
+}
+
+section h2{
+
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+
+}
+
+.mission-container,
+.project-container,
+.stats-container,
+.gallery-container{
+
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+
+}
+
+.mission-card,
+.project-card,
+.stat-box,
+.event-card{
+
+    background: #f4f4f4;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+
+}
+
+.mission-card:hover,
+.project-card:hover,
+.event-card:hover{
+
+    transform: translateY(-5px);
+
+}
+
+
+.project-card img,
+.gallery-item img{
+
+    width:100%;
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}
+
+.gallery-container{
+
+    grid-template-columns: repeat(3,1fr);
+
+}
+
+
+.gallery-item{
+
+    text-align:center;
+
+}
+
+
+.stat-box h3{
+
+    color:#006b3f;
+
+    font-size:2rem;
+
+}
+
+
+.page-banner{
+
+    padding:150px 20px 60px;
+
+    background:#006b3f;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+
+.contact-section{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:40px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+}
+
+.contact-form label{
+
+    display:block;
+
+    margin-bottom:5px;
+
+    font-weight:bold;
+
+}
+
+footer{
+
+    background:#111;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+.navbar_toggle{
+
+    display:none;
+
+}
+@media screen and (max-width: 991px){
+
+
+    .navbar{
+
+        padding: 25px 40px;
+
+    }
+
+
+
+    .hero-content h2{
+
+        font-size: 2.5rem;
+
+    }
+
+
+
+    .mission-container,
+    .project-container,
+    .stats-container,
+    .gallery-container{
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+
+
+    .contact-section{
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+}
+
+
+@media screen and (max-width: 768px){
+
+
+
+    .navbar{
+
+        padding:20px;
+
+    }
+
+
+
+   
+
+
+    .navbar_toggle{
+
+        display:flex;
+
+        flex-direction:column;
+
+        cursor:pointer;
+
+        gap:5px;
+
+    }
+
+
+
+
+    .bar{
+
+        width:25px;
+
+        height:3px;
+
+        background:white;
+
+        border-radius:5px;
+
+    }
+
+
+
+
+    
+
+    .navbar_menu{
+
+        display:none;
+
+        flex-direction:column;
+
+        width:100%;
+
+        position:absolute;
+
+        top:80px;
+
+        left:0;
+
+        background:#111;
+
+        padding:20px 0;
+
+        text-align:center;
+
+    }
+
+
+
+
+    .navbar_menu.active{
+
+        display:flex;
+
+    }
+
+
+
+
+
+    .nav-item{
+
+        margin:10px 0;
+
+    }
+
+
+
+
+    .nav-link{
+
+        font-size:1rem;
+
+    }
+
+
+
+
+
+    
+
+
+    .hero{
+
+        padding:120px 20px 60px;
+
+    }
+
+
+
+
+    .hero-content h2{
+
+        font-size:2rem;
+
+    }
+
+
+
+
+    .hero-content p{
+
+        font-size:1rem;
+
+    }
+
+
+
+
+  
+
+
+    .welcome,
+    .mission,
+    .statistics,
+    .featured-event,
+    .volunteer,
+    .projects,
+    .gallery,
+    .events-section,
+    .contact-section{
+
+        padding:50px 20px;
+
+    }
+
+
+
+
+
+    .mission-container,
+    .project-container,
+    .stats-container,
+    .gallery-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+
+
+    .page-banner{
+
+        padding:120px 20px 50px;
+
+    }
+
+
+
+
+
+    .page-banner h1{
+
+        font-size:2rem;
+
+    }
+
+
+
+
+
+   
+
+
+    .contact-form{
+
+        width:100%;
+
+    }
+
+
+
+
+    .contact-form input,
+    .contact-form textarea{
+
+        font-size:1rem;
+
+    }
+
+
+
+
+
+   
+
+
+    .btn{
+
+        display:block;
+
+        width:80%;
+
+        margin:15px auto;
+
+    }
+
+
+
+
+
+    footer{
+
+        padding:25px 15px;
+
+    }
+
+
+}
+
